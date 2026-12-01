@@ -389,29 +389,45 @@ def extract_road_info(raw_road: str | None, text: str) -> tuple[float | None, st
 
 def extract_built_attrs(raw_year: str | None, text: str) -> dict[str, Any]:
     low = text.lower()
-    # Built area in sq ft
+    # Built area in sq ft (explicit built-up label, or standalone >= 500 sqft not tied to land)
     built_sqft: float | None = None
     m_b = re.search(
-        r"(?:built[\s\-]?up\s*(?:area)?|total\s*floor\s*area|house\s*area)\s*[:\-]?\s*(\d+(?:,\d+)*(?:\.\d+)?)\s*(?:sq\.?\s*ft|sqft)",
+        r"(?:built[\s\-]?up\s*(?:area)?|total\s*floor\s*area|house\s*area|building\s*area)\s*[:\-]?\s*(\d+(?:,\d+)*(?:\.\d+)?)\s*(?:sq\.?\s*ft|sqft)",
         low,
     )
     if m_b:
         built_sqft = float(m_b.group(1).replace(",", ""))
+    else:
+        for m_sf in re.finditer(r"(\d+(?:,\d+)*(?:\.\d+)?)\s*(?:sq\.?\s*ft|sqft)", low):
+            ctx = low[max(0, m_sf.start() - 25):m_sf.start()]
+            if any(k in ctx for k in ("land", "plot", "kitta")):
+                continue
+            val = float(m_sf.group(1).replace(",", ""))
+            if 500.0 <= val <= 100_000.0:
+                built_sqft = val
+                break
 
-    # Floors / storeys / talla
+    # Floors / storeys / talla (handles both "3.5 Storey" / "4 talla" AND "Storey:- 3.5")
     floors: float | None = None
-    m_f = re.search(r"(\d+(?:\.\d+)?)\s*(?:storey|storeys|storied|story|stories|floors?|talla|talle)\b", low)
-    if m_f:
-        val = float(m_f.group(1))
-        if 0.5 <= val <= 20.0:
-            floors = val
+    m_f1 = re.search(
+        r"(\d+(?:\.\d+)?)\s*(?:[\-\s]?)(?:storey|storeys|storied|story|stories|talla|talle)\b",
+        low,
+    )
+    m_f2 = re.search(r"\b(?:storey|storeys|story|total\s*floors?)\s*[:\-]+\s*(\d+(?:\.\d+)?)", low)
+    m_f3 = re.search(r"(\d+(?:\.\d+)?)\s*floors?\b", low)
+    for m_cand in (m_f1, m_f2, m_f3):
+        if m_cand:
+            val = float(m_cand.group(1))
+            if 0.5 <= val <= 20.0:
+                floors = val
+                break
 
-    # Year built (BS 2000..2084 or AD 1950..2027)
+    # Year built (BS 2030..2084 or AD 1950..2026) OR explicit "X years old"
     yr_bs: int | None = None
     yr_ad: int | None = None
     age: float | None = None
     cand = f"{raw_year or ''} "
-    m_yr_ctx = re.search(r"(?:built\s*(?:in|year)?|constructed\s*(?:in)?|year\s*built)\s*[:\-]?\s*(\d{4})", low)
+    m_yr_ctx = re.search(r"(?:built\s*(?:in|year)?|constructed\s*(?:in)?|year\s*built)\s*[:\-–]?\s*(\d{4})", low)
     if m_yr_ctx:
         cand += m_yr_ctx.group(1)
     for m_y in re.findall(r"\b(19\d{2}|20\d{2})\b", cand):
@@ -424,6 +440,12 @@ def extract_built_attrs(raw_year: str | None, text: str) -> dict[str, Any]:
             yr_ad = y
             age = float(max(0, CURRENT_AD_YEAR - y))
             break
+    if age is None:
+        m_old = re.search(r"(\d+(?:\.\d+)?)\s*years?\s*old\b", low)
+        if m_old:
+            val = float(m_old.group(1))
+            if 0.0 <= val <= 100.0:
+                age = val
 
     structure = "missing"
     if any(k in low for k in ("rcc", "pillar", "pillar system", "earthquake resistant", "frame structure")):
@@ -1014,7 +1036,7 @@ def finalize_record(parsed: dict[str, Any], kmc_wards, valley_other, lookup_rows
     # 3. Road, facing, built attributes
     road_w, road_surf, road_cls = extract_road_info(parsed["road_raw"], parsed["body_text"])
     facing = extract_facing(parsed["facing_raw"], f"{parsed['title']} {parsed['body_text']}")
-    built = extract_built_attrs(parsed["year_raw"], parsed["body_text"])
+    built = extract_built_attrs(parsed["year_raw"], f"{parsed['title']} {parsed['body_text']}")
 
     # 4. Location matching
     kmc_status, ward_no, muni, loc_prec, loc_method = match_location(
@@ -1378,7 +1400,28 @@ def main() -> int:
 
     lines += [
         "",
-        "## 5. Coverage Diagnosis & Academic Data Request Option",
+        "## 5. Provisional KMC Asking Price Sanity Check (Non-Weighted, Unadjusted Asking Prices)",
+        "",
+        "> **Caution:** Sample sizes per ward are far below the minimum threshold (0/32 wards have >= 20 rows). These medians/IQRs are strictly a Phase 2 data-sanity check — NOT Phase 5 estimates.",
+        "",
+        "| Subset | Usable `n` | Median (NPR / Aana) | IQR (NPR / Aana) | Min – Max (NPR / Aana) |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for label, sub in [
+        ("Land-only (all KMC incl. ward-ambiguous)", df_land),
+        ("Land-only (KMC Ward 1–32 resolved)", df_land[df_land["kmc_status"] == "in_kmc"]),
+        ("Built total price / land aana (all KMC, incl. building!)", df_built),
+        ("Built total price / land aana (KMC Ward 1–32 resolved)", df_built[df_built["kmc_status"] == "in_kmc"]),
+    ]:
+        vals = sub["price_per_aana_npr"].dropna()
+        if len(vals) > 0:
+            lines.append(
+                f"| {label} | {len(vals)} | {vals.median():,.0f} | {vals.quantile(0.25):,.0f} – {vals.quantile(0.75):,.0f} | {vals.min():,.0f} – {vals.max():,.0f} |"
+            )
+
+    lines += [
+        "",
+        "## 6. Coverage Diagnosis & Academic Data Request Option",
         "",
         "- **Periphery Selection Bias:** Over 70% of parsed Kathmandu sale listings sit outside KMC boundaries (Budhanilkantha, Gokarneshwor, Kageshwori-Manohara, Chandragiri, Tarakeshwor, Tokha, plus mislabeled Lalitpur/Bhaktapur suburbs). Within KMC, inner core wards (Wards 12–28) are mostly empty or ultra-thin because ToS-open portals carry few active urban core listings.",
         "- **If you wish to request non-commercial academic access from blocked major portals (Basobaas / NepalHomes / Gharghaderi):**",

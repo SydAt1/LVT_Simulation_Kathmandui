@@ -1,7 +1,7 @@
 # Phase 2 Audit Report — Cleaning, Deduplication & KMC 32-Ward Coverage
 
-- **Run UTC:** `2026-12-01T06:53:15.083526+00:00`
-- **Git Revision:** `uncommitted` | **Random Seed:** `42` | **Python:** `3.11.2`
+- **Run UTC:** `2026-12-01T07:16:58.519148+00:00`
+- **Git Revision:** `57eb643` | **Random Seed:** `42` | **Python:** `3.11.2`
 - **Canonical Raw Files Loaded:** `npb_kathmandu_raw_20261201.jsonl`, `indus_kathmandu_raw_20261201.jsonl`, `sorealestate_raw_20261201.jsonl`, `gharjagganepal_raw_20261201.jsonl`, `1ropani_raw_20261201.jsonl`
 - **Note on RS Housing:** `rshousing.com.np` failed on 2026-12-01 (`ConnectionResetError 10054`), contributing `0` records.
 
@@ -30,7 +30,7 @@
 - **Built Clean (n=36):** status={'for_sale': 24, 'sold': 12} | age: median=488.8d (IQR 281.4–938.5d, n=36) | price_missing=2, area_missing=2, area_is_range=0, price_outlier=0, usable(for_sale+price+area)=23, usable(incl_sold)=32
 - **Combined KMC (n=79):** status={'for_sale': 62, 'sold': 17} | age: median=307.9d (IQR 217.9–570.8d, n=79) | price_missing=5, area_missing=5, area_is_range=0, price_outlier=0, usable(for_sale+price+area)=56, usable(incl_sold)=69
 
-- **Built Attributes Completeness (n=36):** built_area_sqft=0, floors=5, building_age_years=7, road_width_ft=31
+- **Built Attributes Completeness (n=36):** built_area_sqft=1, floors=26, building_age_years=8, road_width_ft=31
 
 ## 3. Full 32-Ward KMC Coverage Table
 
@@ -81,7 +81,18 @@ Thresholds: `EMPTY` (0 total), `THIN` (< 20 usable priced+area rows), `ADEQUATE`
 - **Ward-text vs locality conflict (check by hand):** 4 listings (`sorealestate:3135`, `sorealestate:3133`, `sorealestate:3128`, `sorealestate:3126`) state `Gongabu, Kathmandu-6` / `Ward No. 6, KMC` in portal copy, whereas KMC Ward 6 is Boudha and Gongabu lies in KMC Ward 26 / Tokha (likely old Gongabu VDC Ward 6 confusion).
 - **Ambiguous Pepsicola rows (`in_kmc_ward_ambiguous`):** 33 of 43 ambiguous rows are tagged `Pepsicola` / `Pepsicola planning` without coordinates or ward number (spans KMC Ward 32 and Kageshwori-Manohara).
 
-## 5. Coverage Diagnosis & Academic Data Request Option
+## 5. Provisional KMC Asking Price Sanity Check (Non-Weighted, Unadjusted Asking Prices)
+
+> **Caution:** Sample sizes per ward are far below the minimum threshold (0/32 wards have >= 20 rows). These medians/IQRs are strictly a Phase 2 data-sanity check — NOT Phase 5 estimates.
+
+| Subset | Usable `n` | Median (NPR / Aana) | IQR (NPR / Aana) | Min – Max (NPR / Aana) |
+|---|---:|---:|---:|---:|
+| Land-only (all KMC incl. ward-ambiguous) | 40 | 6,500,000 | 5,800,000 – 7,625,000 | 1,800,000 – 11,000,000 |
+| Land-only (KMC Ward 1–32 resolved) | 13 | 7,500,000 | 6,500,000 – 8,500,000 | 1,800,000 – 11,000,000 |
+| Built total price / land aana (all KMC, incl. building!) | 32 | 9,545,455 | 8,107,143 – 11,882,857 | 7,000,000 – 28,000,000 |
+| Built total price / land aana (KMC Ward 1–32 resolved) | 17 | 9,000,000 | 8,285,714 – 11,666,667 | 7,142,857 – 15,714,286 |
+
+## 6. Coverage Diagnosis & Academic Data Request Option
 
 - **Periphery Selection Bias:** Over 70% of parsed Kathmandu sale listings sit outside KMC boundaries (Budhanilkantha, Gokarneshwor, Kageshwori-Manohara, Chandragiri, Tarakeshwor, Tokha, plus mislabeled Lalitpur/Bhaktapur suburbs). Within KMC, inner core wards (Wards 12–28) are mostly empty or ultra-thin because ToS-open portals carry few active urban core listings.
 - **If you wish to request non-commercial academic access from blocked major portals (Basobaas / NepalHomes / Gharghaderi):**
