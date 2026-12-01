@@ -1,0 +1,10 @@
+slab_no,lower_npr,upper_npr,marginal_rate_decimal,slab_tax_npr,cumulative_tax_npr,description,marginal_rate_pct,revenue_code,source_citation
+1,0,10000000.0,0.0001,1000.0,1000.0,First Rs. 1 Crore,0.01,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+2,10000000,20000000.0,0.00015,1500.0,2500.0,Next Rs. 1 Crore (1–2 Cr),0.015,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+3,20000000,30000000.0,0.0002,2000.0,4500.0,Next Rs. 1 Crore (2–3 Cr),0.02,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+4,30000000,40000000.0,0.0004,4000.0,8500.0,Next Rs. 1 Crore (3–4 Cr),0.04,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+5,40000000,50000000.0,0.0006,6000.0,14500.0,Next Rs. 1 Crore (4–5 Cr),0.06,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+6,50000000,60000000.0,0.001,10000.0,24500.0,Next Rs. 1 Crore (5–6 Cr),0.1,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+7,60000000,80000000.0,0.003,60000.0,84500.0,Next Rs. 2 Crore (6–8 Cr),0.3,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+8,80000000,100000000.0,0.0045,90000.0,174500.0,Next Rs. 2 Crore (8–10 Cr),0.45,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"
+9,100000000,,0.006,,,Above Rs. 10 Crore,0.6,11313,"KMC Economic Act 2082, Section 2(ka), Schedule 1 (p. 10)"

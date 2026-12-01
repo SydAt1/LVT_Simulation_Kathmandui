@@ -1,0 +1,8 @@
+land_class_ne,land_class_code,rate_per_aana_npr,arrears_penalty_fraction,revenue_code,source_citation
+क,ka,70,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+ख,kha,60,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+ग,ga,50,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+घ,gha,40,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+ङ,nga,30,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+च,cha,20,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"
+वर्ग नखुलेको हकमा,unclassified,40,0.1,11314,"KMC Economic Act 2082, Section 3, Schedule 5 (p. 24)"

@@ -1,0 +1,7 @@
+note_section,connectivity_type,sn,road_type_ne,road_type_en,discount_fraction,effective_multiplier,source_citation
+ka,pass_through,1,सहायक पिच मोटर बाटो,Subsidiary pitched motor road,0.1,0.9,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"
+ka,pass_through,2,कच्ची मोटर बाटो,Unpaved motorable road,0.2,0.8,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"
+ka,pass_through,3,गोरेटो बाटो,Footpath (goreto),0.3,0.7,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"
+kha,dead_end,1,सहायक पिच मोटर बाटो,Subsidiary pitched motor road (dead-end),0.2,0.8,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"
+kha,dead_end,2,कच्ची मोटर बाटो,Unpaved motorable road (dead-end),0.3,0.7,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"
+kha,dead_end,3,"गोरेटो, घरमुनी, चोक भित्रको बाटो","Footpath, under-house, or courtyard access (dead-end)",0.4,0.6,"KMC Economic Act 2082, Schedule 4 Notes (ka) & (kha) (p. 23)"

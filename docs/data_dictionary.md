@@ -49,3 +49,24 @@ Canonical schema for `data/clean/listings_land_clean.*` and `data/clean/listings
 | `price_missing_flag` | bool | Both | `True` if price is missing, zero, or "on call" |
 | `area_missing_flag` | bool | Both | `True` if land area is missing, zero, or unparseable |
 | `price_outlier_flag` | bool | Both | `True` if `price_per_aana_npr < 5e5` or `> 5e7` (flagged for review) |
+
+---
+
+## Official KMC Schedule 4 Land Rate Table (`data/reference/kmc_schedule4_land_rates.*`)
+
+Parsed from Enacted KMC Economic Act 2082, Section 2(gha), Schedule 4 (pp. 13–23).
+
+| Column | Type | Description |
+|---|---|---|
+| `schedule_row_id` | string | Unique row ID (`S4-1` … `S4-180`, `S4-12(a)/(b)`, `S4-80.1`, `S4-90(a)/(b)`, `S4-91.1..7`, `S4-LP.1..4`) |
+| `serial_no` | string | Official serial number (or sub-item label for split/unnumbered rows) |
+| `malpot_zone` | string | `dillibazar` \| `chabahil` \| `kalanki` \| `chamati_housing` \| `land_pooling_projects` |
+| `ward_scope` | string | Explicit ward(s) from Schedule 4 heading/text (`6`, `7`, `6,7`, `13`, `14`, `15`, `32`, `dillibazar_multi_ward`, `dillibazar_zone`, `all_kmc_land_pooling`) |
+| `access_type` | string | `main_road` \| `subsidiary_discount_rule` \| `subsidiary_pitched` \| `unpaved_motorable` \| `goreto_footpath` \| `no_road` \| `land_class_fallback` \| `planned_road_width` \| `unlisted_main_road_fallback` |
+| `rate_per_aana_npr` | Int64 (nullable) | Statutory land value per aana (31.79 sq m) in NPR (`NULL` for pointer/rule rows referencing End-Notes (ka)/(kha)) |
+| `road_description_ne` | string | Unicode Devanagari road/zone description converted from Preeti |
+| `road_description_preeti` | string | Raw Preeti text extracted from PDF (for exact audit traceability) |
+| `rate_note` | string | Rule note for pointer rows (e.g., Notes (ka)/(kha) discounts) |
+| `ward_note` | string | Citation of heading/text source for `ward_scope` (including Act typos) |
+| `source_page` | int | 1-indexed PDF page in `kmc_economic_act_2082.pdf` |
+| `source_act` | string | Statutory citation (`KMC Economic Act 2082 (FY 2082/83)`) |

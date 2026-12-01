@@ -43,3 +43,10 @@ All external portals, boundary datasets, and official documents audited or inges
 |---|---|---|---|---|
 | **KMC 32-Ward Boundaries** | Nepal Survey Department administrative ward shapefile (`SaugatPdl/nepal-administrative-boundary-shapefiles`) | `https://github.com/SaugatPdl/nepal-administrative-boundary-shapefiles/raw/main/Ward/5_NepalWards.shp` | 2026-12-01 | Reprojected from `Nepal_MUTM_Central_84_Everest_1830` to WGS84 (`EPSG:4326`) into `data/reference/kmc_wards.geojson` (32/32 KMC wards, 49.45 sq km) and `data/reference/valley_other_wards.geojson` (215 non-KMC Kathmandu Valley wards). |
 | **KMC Official Ward Locality List** | Kathmandu Metropolitan City Official Portal | `https://kathmandu.gov.np` | 2026-12-01 | Ward office localities for Wards 1–32 used as anchor entries in `data/reference/kmc_localities_lookup.csv`. |
+
+## 3. Official KMC Legal & Fiscal Sources (Phase 3)
+
+| Document | Authority | Official URL | Date Verified | Notes |
+|---|---|---|---|---|
+| **KMC Economic Act, 2082 (`आर्थिक ऐन, २०८२`, FY 2082/83)** | Kathmandu Metropolitan City (Municipal Assembly) | `https://files.kathmandu.gov.np/uploads/law/2025/07/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%90%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8.pdf` (notice: `https://kathmandu.gov.np/np/notices/economic-act-2082-of-kathmandu-metropolitan-city`) | 2026-12-01 | Enacted law (82 pp., Preeti-encoded PDF). Primary source for Sections 2–3 and Schedules 1–5 (`data/raw/official/kmc_economic_act_2082.pdf`). |
+| **KMC Financial Bill, 2083 (`आर्थिक विधेयक, २०८३`, FY 2083/84)** | Kathmandu Metropolitan City | `https://files.kathmandu.gov.np/uploads/medias/972eddda919c4cb9989f3dac4a76a2b4.pdf` (notice: `https://kathmandu.gov.np/en/notices/financial-bill-2083-formulated-to-implement-the-financial-proposals-of-kathmandu-metropolitan-city`) | 2026-12-01 | Cross-check (85 pp.). Schedules 1, 2, 3, 4 Notes, 5, and all 178 Schedule 4 numeric rates are identical to Enacted Act 2082; adds 1 road row in Ward 15 (SN 166 Ring Road = Rs. 25,00,000/aana). |
