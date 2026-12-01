@@ -1,0 +1,16 @@
+# Raw data kept local/untracked (e.g., NPB ToS §3.1 prohibits public redistribution)
+data/raw/*
+!data/raw/README.md
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets / OS artifacts
+.env
+.DS_Store
+Thumbs.db

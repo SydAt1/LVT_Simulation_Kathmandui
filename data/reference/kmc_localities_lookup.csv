@@ -1,0 +1,247 @@
+locality_pattern,kmc_status,ward_no,municipality,notes
+# --- NON-KMC MUNICIPALITIES IN KATHMANDU DISTRICT ---
+budhanilkantha,outside_kmc,,Budhanilkantha,Separate municipality north of KMC
+buddhanilkanth,outside_kmc,,Budhanilkantha,Spelling variant
+budhanilkanth,outside_kmc,,Budhanilkantha,Spelling variant
+chapali,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+bhadrakali,outside_kmc,,Budhanilkantha,Chapali Bhadrakali / Khadka Bhadrakali (Budhanilkantha)
+kapan,outside_kmc,,Budhanilkantha,Budhanilkantha municipality (Wards 10-12)
+chunikhel,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+hattigauda,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+hephali,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+golfutar,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+passikot,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+pasikot,outside_kmc,,Budhanilkantha,Spelling variant
+bhangal,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+lasuntar,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+sundarbasti,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+sunderbasti,outside_kmc,,Budhanilkantha,Spelling variant
+baluwakhani,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+karuna hospital,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+taulung,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+tokha,outside_kmc,,Tokha,Separate municipality north of KMC
+dhapasi,outside_kmc,,Tokha,Tokha municipality (Note: parts near Basundhara border KMC Ward 3)
+gongabu,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Ward 26/29 border and Tokha; use coords/ward if present
+jhor,outside_kmc,,Tokha,Tokha municipality
+grande,outside_kmc,,Tokha,Tokha/Dhapasi area
+gokarneshwor,outside_kmc,,Gokarneshwor,Separate municipality northeast of KMC
+gokarneswor,outside_kmc,,Gokarneshwor,Spelling variant
+gokarna,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+jorpati,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+nayapati,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+sundarijal,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+aarubari,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+besigaun,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+attarkhel,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+makalbari,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+narayantar,outside_kmc,,Gokarneshwor,Gokarneshwor municipality
+tarakeshwor,outside_kmc,,Tarakeshwor,Separate municipality northwest of KMC
+tarkeshwor,outside_kmc,,Tarakeshwor,Spelling variant
+manamaiju,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+dharmasthali,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+goldhunga,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+jitpurphedi,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+jitpurfedi,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+futung,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+phutung,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+sangla,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+kabhresthali,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+lambagar,outside_kmc,,Tarakeshwor,Tarakeshwor municipality
+nagarjun,outside_kmc,,Nagarjun,Separate municipality west of KMC
+sitapaila,outside_kmc,,Nagarjun,Nagarjun municipality
+ramkot,outside_kmc,,Nagarjun,Nagarjun municipality
+syuchatar,outside_kmc,,Nagarjun,Nagarjun municipality
+seuchatar,outside_kmc,,Nagarjun,Nagarjun municipality
+ichangu,outside_kmc,,Nagarjun,Nagarjun municipality
+bhimdhunga,outside_kmc,,Nagarjun,Nagarjun municipality
+raniban,outside_kmc,,Nagarjun,Nagarjun municipality (Banasthali/Raniban border)
+halchowk,outside_kmc,,Nagarjun,Nagarjun municipality
+chandragiri,outside_kmc,,Chandragiri,Separate municipality southwest of KMC
+thankot,outside_kmc,,Chandragiri,Chandragiri municipality
+satungal,outside_kmc,,Chandragiri,Chandragiri municipality
+naikap,outside_kmc,,Chandragiri,Chandragiri municipality
+balambu,outside_kmc,,Chandragiri,Chandragiri municipality
+dahachok,outside_kmc,,Chandragiri,Chandragiri municipality
+tinthana,outside_kmc,,Chandragiri,Chandragiri municipality
+matatirtha,outside_kmc,,Chandragiri,Chandragiri municipality
+machhegaun,outside_kmc,,Chandragiri,Chandragiri municipality
+kisipidi,outside_kmc,,Chandragiri,Chandragiri municipality
+gurjudhara,outside_kmc,,Chandragiri,Chandragiri municipality
+kirtipur,outside_kmc,,Kirtipur,Separate municipality southwest of KMC
+chobhar,outside_kmc,,Kirtipur,Kirtipur municipality
+tyanglaphat,outside_kmc,,Kirtipur,Kirtipur municipality
+panga,outside_kmc,,Kirtipur,Kirtipur municipality
+nagaun,outside_kmc,,Kirtipur,Kirtipur municipality
+kageshwori,outside_kmc,,Kageshwori-Manohara,Separate municipality east of KMC
+kageshwari,outside_kmc,,Kageshwori-Manohara,Spelling variant
+manohara,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+gothatar,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+mulpani,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+daanchhi,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+danchhi,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+thali,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+kandaghari,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+kadaghari,outside_kmc,,Kageshwori-Manohara,Spelling variant
+birendrachowk,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+shankharapur,outside_kmc,,Shankharapur,Separate municipality far east of KMC
+sankharapur,outside_kmc,,Shankharapur,Spelling variant
+sankhu,outside_kmc,,Shankharapur,Shankharapur municipality
+tenzing chowk,outside_kmc,,Budhanilkantha,Kapan / Budhanilkantha border
+kalika park,outside_kmc,,Kageshwori-Manohara,Gothatar / Kageshwori-Manohara area
+lapsedi,outside_kmc,,Shankharapur,Shankharapur municipality
+lapsiphedi,outside_kmc,,Shankharapur,Shankharapur municipality
+dakshinkali,outside_kmc,,Dakshinkali,Separate municipality south of KMC
+pharping,outside_kmc,,Dakshinkali,Dakshinkali municipality
+chalnakhel,outside_kmc,,Dakshinkali,Dakshinkali municipality
+sheshnarayan,outside_kmc,,Dakshinkali,Dakshinkali municipality
+chhaimale,outside_kmc,,Dakshinkali,Dakshinkali municipality
+# --- OTHER DISTRICTS SOMETIMES MISLABELED ---
+lalitpur,outside_kmc,,Lalitpur,Lalitpur District
+sanepa,outside_kmc,,Lalitpur,Lalitpur Metropolitan City
+jhamsikhel,outside_kmc,,Lalitpur,Lalitpur Metropolitan City
+imadol,outside_kmc,,Mahalaxmi,Lalitpur District
+tikathali,outside_kmc,,Mahalaxmi,Lalitpur District
+bhaisepati,outside_kmc,,Lalitpur,Lalitpur Metropolitan City
+lubhu,outside_kmc,,Mahalaxmi,Lalitpur District
+dhapakhel,outside_kmc,,Lalitpur,Lalitpur Metropolitan City
+sunakothi,outside_kmc,,Lalitpur,Lalitpur Metropolitan City
+thecho,outside_kmc,,Godawari,Lalitpur District
+godawari,outside_kmc,,Godawari,Lalitpur District
+bhaktapur,outside_kmc,,Bhaktapur,Bhaktapur District
+jadibuti,outside_kmc,,Madhyapur Thimi,Spans KMC Ward 32 / Madhyapur Thimi border; check explicit ward
+pepsicola,in_kmc_ward_ambiguous,,KMC / Kageshwori-Manohara,Spans KMC Ward 32 and Kageshwori-Manohara; do not auto-assign
+# --- VERIFIED KMC LOCALITIES (SINGLE WARD FROM KMC OFFICIAL WARD LIST) ---
+naxal,in_kmc,1,Kathmandu Metropolitan City,KMC Ward 1 office locality
+durbarmarg,in_kmc,1,Kathmandu Metropolitan City,KMC Ward 1
+lazimpat,in_kmc,2,Kathmandu Metropolitan City,KMC Ward 2 office locality
+baluwatar,in_kmc,4,Kathmandu Metropolitan City,KMC Ward 4 office locality
+dhumbarahi,in_kmc,4,Kathmandu Metropolitan City,KMC Ward 4
+chandol,in_kmc,4,Kathmandu Metropolitan City,KMC Ward 4
+sukedhara,in_kmc,4,Kathmandu Metropolitan City,KMC Ward 4
+hadigaun,in_kmc,5,Kathmandu Metropolitan City,KMC Ward 5 office locality
+handigaun,in_kmc,5,Kathmandu Metropolitan City,KMC Ward 5 office locality
+bhatbhateni,in_kmc,5,Kathmandu Metropolitan City,KMC Ward 5
+tangal,in_kmc,5,Kathmandu Metropolitan City,KMC Ward 5
+boudha,in_kmc,6,Kathmandu Metropolitan City,KMC Ward 6 office locality
+boudhanath,in_kmc,6,Kathmandu Metropolitan City,KMC Ward 6
+tinchuli,in_kmc,6,Kathmandu Metropolitan City,KMC Ward 6
+ramhiti,in_kmc,6,Kathmandu Metropolitan City,KMC Ward 6
+mitrapark,in_kmc,7,Kathmandu Metropolitan City,KMC Ward 7 office locality
+jayabageshwori,in_kmc,8,Kathmandu Metropolitan City,KMC Ward 8 office locality
+gaushala,in_kmc,9,Kathmandu Metropolitan City,KMC Ward 9 office locality
+battisputali,in_kmc,9,Kathmandu Metropolitan City,KMC Ward 9
+sinamangal,in_kmc,9,Kathmandu Metropolitan City,KMC Ward 9
+bijayachowk,in_kmc,9,Kathmandu Metropolitan City,KMC Ward 9
+teku,in_kmc,12,Kathmandu Metropolitan City,KMC Ward 12 office locality
+kalimati,in_kmc,13,Kathmandu Metropolitan City,KMC Ward 13 office locality
+bafal,in_kmc,13,Kathmandu Metropolitan City,KMC Ward 13/14 border - primarily 13; check coords
+tahachal,in_kmc,13,Kathmandu Metropolitan City,KMC Ward 13
+kuleshwor,in_kmc,14,Kathmandu Metropolitan City,KMC Ward 14
+balkhu,in_kmc,14,Kathmandu Metropolitan City,KMC Ward 14
+kalanki,in_kmc,14,Kathmandu Metropolitan City,KMC Ward 14 office locality
+dallu,in_kmc,15,Kathmandu Metropolitan City,KMC Ward 15 office locality
+swoyambhu,in_kmc,15,Kathmandu Metropolitan City,KMC Ward 15
+swayambhu,in_kmc,15,Kathmandu Metropolitan City,KMC Ward 15
+chhauni,in_kmc,15,Kathmandu Metropolitan City,KMC Ward 15
+balaju,in_kmc,16,Kathmandu Metropolitan City,KMC Ward 16 office locality
+nayabazar,in_kmc,16,Kathmandu Metropolitan City,KMC Ward 16
+banasthali,in_kmc,16,Kathmandu Metropolitan City,KMC Ward 16
+machhapokhari,in_kmc,16,Kathmandu Metropolitan City,KMC Ward 16
+chhetrapati,in_kmc,17,Kathmandu Metropolitan City,KMC Ward 17 office locality
+dhobichaur,in_kmc,17,Kathmandu Metropolitan City,KMC Ward 17
+naradevi,in_kmc,18,Kathmandu Metropolitan City,KMC Ward 18 office locality
+damaitol,in_kmc,19,Kathmandu Metropolitan City,KMC Ward 19 office locality
+bhimsensthan,in_kmc,20,Kathmandu Metropolitan City,KMC Ward 20 office locality
+maru,in_kmc,20,Kathmandu Metropolitan City,KMC Ward 20
+lagan,in_kmc,21,Kathmandu Metropolitan City,KMC Ward 21
+tebahal,in_kmc,22,Kathmandu Metropolitan City,KMC Ward 22
+new road,in_kmc,22,Kathmandu Metropolitan City,KMC Ward 22/24; primarily 22
+ombahal,in_kmc,23,Kathmandu Metropolitan City,KMC Ward 23 office locality
+basantapur,in_kmc,23,Kathmandu Metropolitan City,KMC Ward 23
+makhan,in_kmc,24,Kathmandu Metropolitan City,KMC Ward 24
+ason,in_kmc,25,Kathmandu Metropolitan City,KMC Ward 25 office locality
+bhotahiti,in_kmc,25,Kathmandu Metropolitan City,KMC Ward 25
+thamel,in_kmc,26,Kathmandu Metropolitan City,KMC Ward 26 office locality
+lainchaur,in_kmc,26,Kathmandu Metropolitan City,KMC Ward 26
+samakhusi,in_kmc,26,Kathmandu Metropolitan City,KMC Ward 26
+kapurdhara,in_kmc,26,Kathmandu Metropolitan City,KMC Ward 26
+mahabouddha,in_kmc,27,Kathmandu Metropolitan City,KMC Ward 27 office locality
+bhotebahal,in_kmc,21,Kathmandu Metropolitan City,KMC Ward 21
+bagbazar,in_kmc,28,Kathmandu Metropolitan City,KMC Ward 28 office locality
+putalisadak,in_kmc,28,Kathmandu Metropolitan City,KMC Ward 28
+dillibazar,in_kmc,29,Kathmandu Metropolitan City,KMC Ward 29 office locality
+dillibazzar,in_kmc,29,Kathmandu Metropolitan City,Spelling variant
+anamnagar,in_kmc,29,Kathmandu Metropolitan City,KMC Ward 29
+ghattekulo,in_kmc,29,Kathmandu Metropolitan City,KMC Ward 29
+gyaneshwor,in_kmc,30,Kathmandu Metropolitan City,KMC Ward 30 office locality
+maitidevi,in_kmc,30,Kathmandu Metropolitan City,KMC Ward 30
+shantinagar,in_kmc,31,Kathmandu Metropolitan City,KMC Ward 31 office locality
+minbhawan,in_kmc,31,Kathmandu Metropolitan City,KMC Ward 31
+koteshwor,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32 office locality
+koteshwar,in_kmc,32,Kathmandu Metropolitan City,Spelling variant
+sahayoginagar,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32
+sahayogi nagar,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32
+tinkune,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32
+narephat,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32
+subidhanagar,in_kmc,32,Kathmandu Metropolitan City,KMC Ward 32
+# --- IN KMC BUT MULTI-WARD / AMBIGUOUS WITHOUT COORDS OR EXPLICIT WARD ---
+maharajgunj,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 3 and 4
+bansbari,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Ward 3 / Budhanilkantha border
+basundhara,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Ward 3 and Tokha/Dhapasi border
+panipokhari,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Ward 2 and 3
+chabahil,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Ward 7 and 6
+baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+new baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+naya baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+mid-baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+mid baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+old baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 9, 10, 30, 31
+shankhamul,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+buddhanagar,in_kmc,10,Kathmandu Metropolitan City,KMC Ward 10
+thapathali,in_kmc,11,Kathmandu Metropolitan City,KMC Ward 11
+tripureshwor,in_kmc,11,Kathmandu Metropolitan City,KMC Ward 11
+maitighar,in_kmc,11,Kathmandu Metropolitan City,KMC Ward 11
+sundhara,in_kmc,11,Kathmandu Metropolitan City,KMC Ward 11/22 border (Ward 11 Bagh Durbar / Ward 22)
+babarmahal,in_kmc,11,Kathmandu Metropolitan City,KMC Ward 11
+kamaladi,in_kmc,28,Kathmandu Metropolitan City,KMC Ward 28
+kamalpokhari,in_kmc,1,Kathmandu Metropolitan City,KMC Ward 1/30 border - check coords
+ratopul,in_kmc,30,Kathmandu Metropolitan City,KMC Ward 30
+siphal,in_kmc,7,Kathmandu Metropolitan City,KMC Ward 7
+kalopul,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 5 and 30
+chabahil gopi krishna,in_kmc,7,Kathmandu Metropolitan City,KMC Ward 7
+saraswati nagar,in_kmc,6,Kathmandu Metropolitan City,KMC Ward 6 (Chabahil/Boudha/Kapan border - verify coords)
+# --- ADDITIONAL SPELLING VARIANTS & OUTER SUBURBS OBSERVED IN PORTALS ---
+budhanilkanth,outside_kmc,,Budhanilkantha,Spelling variant
+buddhanilkantha,outside_kmc,,Budhanilkantha,Spelling variant
+buddhanilkanth,outside_kmc,,Budhanilkantha,Spelling variant
+budhanilknatha,outside_kmc,,Budhanilkantha,Spelling variant
+baudhanilkantha,outside_kmc,,Budhanilkantha,Spelling variant
+pasikot,outside_kmc,,Budhanilkantha,Spelling variant of Passikot
+lasuntar,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+sundarbasti,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+sunderbasti,outside_kmc,,Budhanilkantha,Spelling variant
+karuna hospital,outside_kmc,,Budhanilkantha,Chunikhel / Budhanilkantha
+ganesh chowk,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+ganeshchowk,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+baluwakhani,outside_kmc,,Budhanilkantha,Kapan / Budhanilkantha
+kamitar height,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+pathibhara height,outside_kmc,,Budhanilkantha,Budhanilkantha municipality
+kadaghari,outside_kmc,,Kageshwori-Manohara,Spelling variant of Kandaghari
+kadagari,outside_kmc,,Kageshwori-Manohara,Spelling variant of Kandaghari
+suncity,outside_kmc,,Kageshwori-Manohara,Pepsicola / Kageshwori-Manohara
+baniyatar,outside_kmc,,Tokha,Tokha municipality
+grandy,outside_kmc,,Tokha,Grande / Tokha municipality
+grandi,outside_kmc,,Tokha,Grande / Tokha municipality
+lazimpath,in_kmc,2,Kathmandu Metropolitan City,Spelling variant of Lazimpat
+narefat,in_kmc,32,Kathmandu Metropolitan City,Spelling variant of Narephat
+sahayoginagar,in_kmc,32,Kathmandu Metropolitan City,Koteshwor / Ward 32
+mid baneshwor,in_kmc_ward_ambiguous,,Kathmandu Metropolitan City,Spans KMC Wards 10 and 31
+maitinagar,in_kmc,14,Kathmandu Metropolitan City,Kalanki / KMC Ward 14
+chabahil gopikrishna,in_kmc,7,Kathmandu Metropolitan City,KMC Ward 7
+birendra chowk,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+sankharapur,outside_kmc,,Shankharapur,Spelling variant of Shankharapur
+palubari,outside_kmc,,Shankharapur,Shankharapur municipality
+bhadrawas,outside_kmc,,Kageshwori-Manohara,Bhadrabas / Kageshwori-Manohara
+bhadrabas,outside_kmc,,Kageshwori-Manohara,Kageshwori-Manohara municipality
+changunarayan,outside_kmc,,Changunarayan,Bhaktapur District
+dillibazzar,in_kmc,29,Kathmandu Metropolitan City,Spelling variant of Dillibazar
